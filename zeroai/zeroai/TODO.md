@@ -1,0 +1,4 @@
+- [x] Update App.tsx: Add isCollapsed state, wrap layout in flex container, pass isCollapsed to Sidebar, update Header props for toggle
+- [x] Update Sidebar.tsx: Change to collapsible design, remove fixed positioning and overlay, add conditional width and hide text when collapsed
+- [x] Update Header.tsx: Remove menu button, make logo button toggle sidebar, add matching styles
+- [x] Test layout for responsiveness and smooth transitions
