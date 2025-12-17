@@ -1,0 +1,6 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { Zap } from 'lucide-react';
+const LoadingScreen = () => {
+    return (_jsx("div", { className: "min-h-screen bg-gradient-to-br from-blue-900 via-blue-800 to-indigo-900 flex items-center justify-center", children: _jsxs("div", { className: "text-center", children: [_jsxs("div", { className: "relative", children: [_jsx("div", { className: "absolute inset-0 animate-ping", children: _jsx(Zap, { className: "w-24 h-24 mx-auto text-blue-300 opacity-75" }) }), _jsx(Zap, { className: "w-24 h-24 mx-auto text-white animate-pulse" })] }), _jsx("h1", { className: "text-6xl font-bold text-white mt-8 tracking-tight", children: "Zero" }), _jsx("div", { className: "mt-6 flex justify-center", children: _jsxs("div", { className: "flex space-x-2", children: [_jsx("div", { className: "w-3 h-3 bg-blue-400 rounded-full animate-bounce" }), _jsx("div", { className: "w-3 h-3 bg-blue-400 rounded-full animate-bounce", style: { animationDelay: '0.1s' } }), _jsx("div", { className: "w-3 h-3 bg-blue-400 rounded-full animate-bounce", style: { animationDelay: '0.2s' } })] }) }), _jsx("p", { className: "text-blue-200 mt-4 text-lg font-light", children: "Powering the Future of AI" })] }) }));
+};
+export default LoadingScreen;
